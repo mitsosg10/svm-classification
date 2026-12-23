@@ -1,0 +1,2 @@
+kpca,kernel,gamma_mult,degree,m,reg,clf,train_acc,test_acc,f1_macro,precision_macro,recall_macro,fit_time_total,kpca_fit_time,lda_fit_time,pred_time,cv_mean,cv_std
+results\cifar10\kpca\rbf_g1_n50000_fit10000,rbf,1.0,3,2000,0.001,svm-rbf C=1 g=1g0,0.5941,0.5339,0.53178687814646,0.5314848426275656,0.5338999999999999,129.4085236992687,104.31610509939492,25.09241859987378,8.721805299632251,0.5243599999999999,0.0037017563399013324

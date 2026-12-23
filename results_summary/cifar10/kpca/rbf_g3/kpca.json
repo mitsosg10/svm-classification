@@ -1,0 +1,108 @@
+{
+ "dataset": "cifar10",
+ "data_dir": "data",
+ "cifar_dir": null,
+ "train_file": null,
+ "test_file": null,
+ "svhn_extra": false,
+ "classes": null,
+ "seed": 0,
+ "n_final": 10000,
+ "n_test": null,
+ "no_pca": false,
+ "pca_var": 0.9,
+ "kernel": "rbf",
+ "gamma_mult": 3.0,
+ "degree": 3,
+ "coef0": 0.0,
+ "m": 2000,
+ "check_m": "2,10,30,100,300,1000,3000",
+ "cv": 5,
+ "tag": null,
+ "dataset_name": "cifar10",
+ "gamma": 0.017465053126215935,
+ "gamma_0": 0.005821684375405312,
+ "features": "PCA (3072 -> 97)",
+ "m_kept": 2000,
+ "time_kernel": 1.7490382995456457,
+ "time_eig": 87.04094440024346,
+ "time_project_test": 3.190337300300598,
+ "fit_time": 88.98898599948734,
+ "check": [
+  {
+   "m": 2,
+   "ncc_cv": 0.1855,
+   "ncc_cv_std": 0.005062114182829151,
+   "ncc_test": 0.1887,
+   "1nn_cv": 0.14739999999999998,
+   "1nn_cv_std": 0.012759310326189266,
+   "1nn_test": 0.1463
+  },
+  {
+   "m": 10,
+   "ncc_cv": 0.2625,
+   "ncc_cv_std": 0.004015594601052256,
+   "ncc_test": 0.269,
+   "1nn_cv": 0.2323,
+   "1nn_cv_std": 0.004855409354524081,
+   "1nn_test": 0.2218
+  },
+  {
+   "m": 30,
+   "ncc_cv": 0.2923,
+   "ncc_cv_std": 0.004086563348340513,
+   "ncc_test": 0.2987,
+   "1nn_cv": 0.279,
+   "1nn_cv_std": 0.010228636272739374,
+   "1nn_test": 0.2722
+  },
+  {
+   "m": 100,
+   "ncc_cv": 0.3116,
+   "ncc_cv_std": 0.005470374758643146,
+   "ncc_test": 0.3163,
+   "1nn_cv": 0.3095,
+   "1nn_cv_std": 0.009048480535426937,
+   "1nn_test": 0.3017
+  },
+  {
+   "m": 300,
+   "ncc_cv": 0.3209,
+   "ncc_cv_std": 0.007092249290598864,
+   "ncc_test": 0.3238,
+   "1nn_cv": 0.32630000000000003,
+   "1nn_cv_std": 0.00992219733728372,
+   "1nn_test": 0.3132
+  },
+  {
+   "m": 1000,
+   "ncc_cv": 0.3287,
+   "ncc_cv_std": 0.006389444420291961,
+   "ncc_test": 0.3288,
+   "1nn_cv": 0.3261,
+   "1nn_cv_std": 0.00848822714116441,
+   "1nn_test": 0.2747
+  },
+  {
+   "m": 2000,
+   "ncc_cv": 0.3327,
+   "ncc_cv_std": 0.005630275304103704,
+   "ncc_test": 0.3298,
+   "1nn_cv": 0.3536,
+   "1nn_cv_std": 0.004021815510438044,
+   "1nn_test": 0.2788
+  }
+ ],
+ "class_names": [
+  "airplane",
+  "automobile",
+  "bird",
+  "cat",
+  "deer",
+  "dog",
+  "frog",
+  "horse",
+  "ship",
+  "truck"
+ ]
+}

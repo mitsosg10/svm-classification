@@ -1,0 +1,87 @@
+{
+ "dataset": "libsvm",
+ "data_dir": "data",
+ "cifar_dir": null,
+ "train_file": "data\\covtype.scale01.bz2",
+ "test_file": null,
+ "svhn_extra": false,
+ "classes": null,
+ "seed": 0,
+ "n_final": 4900,
+ "n_test": 2100,
+ "no_pca": false,
+ "pca_var": 0.9,
+ "kernel": "sigmoid",
+ "gamma_mult": 0.1,
+ "degree": 3,
+ "coef0": 0.0,
+ "m": 3000,
+ "check_m": "2,10,30,100,300,1000,3000",
+ "cv": 5,
+ "tag": null,
+ "dataset_name": "covtype.scale01",
+ "gamma": 0.061676192283630374,
+ "gamma_0": 0.6167619228363037,
+ "features": "PCA (54 -> 19)",
+ "m_kept": 281,
+ "time_kernel": 0.40723610017448664,
+ "time_eig": 9.814759799279273,
+ "time_project_test": 0.21112010069191456,
+ "fit_time": 10.28812300041318,
+ "check": [
+  {
+   "m": 2,
+   "ncc_cv": 0.2724489795918367,
+   "ncc_cv_std": 0.009098242091901524,
+   "ncc_test": 0.2842857142857143,
+   "1nn_cv": 0.5548979591836735,
+   "1nn_cv_std": 0.011665724560839018,
+   "1nn_test": 0.570952380952381
+  },
+  {
+   "m": 10,
+   "ncc_cv": 0.3324489795918367,
+   "ncc_cv_std": 0.018972458611258982,
+   "ncc_test": 0.35714285714285715,
+   "1nn_cv": 0.6842857142857144,
+   "1nn_cv_std": 0.0018536634821005272,
+   "1nn_test": 0.7019047619047619
+  },
+  {
+   "m": 30,
+   "ncc_cv": 0.3685714285714286,
+   "ncc_cv_std": 0.02580846052626013,
+   "ncc_test": 0.3952380952380952,
+   "1nn_cv": 0.7014285714285714,
+   "1nn_cv_std": 0.014223626009553328,
+   "1nn_test": 0.7233333333333334
+  },
+  {
+   "m": 100,
+   "ncc_cv": 0.3685714285714286,
+   "ncc_cv_std": 0.02580846052626013,
+   "ncc_test": 0.3952380952380952,
+   "1nn_cv": 0.7014285714285714,
+   "1nn_cv_std": 0.014223626009553328,
+   "1nn_test": 0.7233333333333334
+  },
+  {
+   "m": 281,
+   "ncc_cv": 0.3685714285714286,
+   "ncc_cv_std": 0.02580846052626013,
+   "ncc_test": 0.3952380952380952,
+   "1nn_cv": 0.7014285714285714,
+   "1nn_cv_std": 0.014223626009553328,
+   "1nn_test": 0.7233333333333334
+  }
+ ],
+ "class_names": [
+  "Spruce/Fir",
+  "Lodgepole Pine",
+  "Ponderosa Pine",
+  "Cottonwood/Willow",
+  "Aspen",
+  "Douglas-fir",
+  "Krummholz"
+ ]
+}

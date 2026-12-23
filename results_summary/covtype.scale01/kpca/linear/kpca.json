@@ -1,0 +1,69 @@
+{
+ "dataset": "libsvm",
+ "data_dir": "data",
+ "cifar_dir": null,
+ "train_file": "data\\covtype.scale01.bz2",
+ "test_file": null,
+ "svhn_extra": false,
+ "classes": null,
+ "seed": 0,
+ "n_final": 4900,
+ "n_test": 2100,
+ "no_pca": false,
+ "pca_var": 0.9,
+ "kernel": "linear",
+ "gamma_mult": 1.0,
+ "degree": 3,
+ "coef0": 0.0,
+ "m": 3000,
+ "check_m": "2,10,30,100,300,1000,3000",
+ "cv": 5,
+ "tag": null,
+ "dataset_name": "covtype.scale01",
+ "gamma": 0.6167619228363037,
+ "gamma_0": 0.6167619228363037,
+ "features": "PCA (54 -> 19)",
+ "m_kept": 19,
+ "time_kernel": 0.1296489993110299,
+ "time_eig": 9.674755100160837,
+ "time_project_test": 0.053521000780165195,
+ "fit_time": 9.86027959920466,
+ "check": [
+  {
+   "m": 2,
+   "ncc_cv": 0.27285714285714285,
+   "ncc_cv_std": 0.008118499706496354,
+   "ncc_test": 0.28476190476190477,
+   "1nn_cv": 0.5530612244897959,
+   "1nn_cv_std": 0.011612047629327589,
+   "1nn_test": 0.5685714285714286
+  },
+  {
+   "m": 10,
+   "ncc_cv": 0.33285714285714285,
+   "ncc_cv_std": 0.019190728186111203,
+   "ncc_test": 0.3566666666666667,
+   "1nn_cv": 0.6848979591836735,
+   "1nn_cv_std": 0.0019627942920073037,
+   "1nn_test": 0.700952380952381
+  },
+  {
+   "m": 19,
+   "ncc_cv": 0.3683673469387755,
+   "ncc_cv_std": 0.025601876102641596,
+   "ncc_test": 0.3952380952380952,
+   "1nn_cv": 0.7014285714285714,
+   "1nn_cv_std": 0.014223626009553328,
+   "1nn_test": 0.7233333333333334
+  }
+ ],
+ "class_names": [
+  "Spruce/Fir",
+  "Lodgepole Pine",
+  "Ponderosa Pine",
+  "Cottonwood/Willow",
+  "Aspen",
+  "Douglas-fir",
+  "Krummholz"
+ ]
+}

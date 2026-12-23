@@ -1,0 +1,81 @@
+{
+ "dataset": "cifar10",
+ "data_dir": "data",
+ "cifar_dir": null,
+ "train_file": null,
+ "test_file": null,
+ "svhn_extra": false,
+ "classes": null,
+ "seed": 0,
+ "n_final": 10000,
+ "n_test": null,
+ "no_pca": false,
+ "pca_var": 0.9,
+ "kernel": "linear",
+ "gamma_mult": 1.0,
+ "degree": 3,
+ "coef0": 0.0,
+ "m": 3000,
+ "check_m": "2,10,30,100,300,1000,3000",
+ "cv": 5,
+ "tag": null,
+ "dataset_name": "cifar10",
+ "gamma": 0.005821684375405312,
+ "gamma_0": 0.005821684375405312,
+ "features": "PCA (3072 -> 97)",
+ "m_kept": 97,
+ "time_kernel": 0.63247299939394,
+ "time_eig": 79.24071959964931,
+ "time_project_test": 0.5791814997792244,
+ "fit_time": 80.08837679959834,
+ "check": [
+  {
+   "m": 2,
+   "ncc_cv": 0.199,
+   "ncc_cv_std": 0.005722761571129804,
+   "ncc_test": 0.2044,
+   "1nn_cv": 0.1479,
+   "1nn_cv_std": 0.007360366838684057,
+   "1nn_test": 0.1369
+  },
+  {
+   "m": 10,
+   "ncc_cv": 0.2514,
+   "ncc_cv_std": 0.007092249290598864,
+   "ncc_test": 0.2601,
+   "1nn_cv": 0.26530000000000004,
+   "1nn_cv_std": 0.007538235867893767,
+   "1nn_test": 0.2681
+  },
+  {
+   "m": 30,
+   "ncc_cv": 0.26130000000000003,
+   "ncc_cv_std": 0.010598348928017053,
+   "ncc_test": 0.2727,
+   "1nn_cv": 0.3159,
+   "1nn_cv_std": 0.011496738667987554,
+   "1nn_test": 0.3254
+  },
+  {
+   "m": 97,
+   "ncc_cv": 0.2636,
+   "ncc_cv_std": 0.010291987174496487,
+   "ncc_test": 0.2746,
+   "1nn_cv": 0.3161,
+   "1nn_cv_std": 0.007411140263144403,
+   "1nn_test": 0.3121
+  }
+ ],
+ "class_names": [
+  "airplane",
+  "automobile",
+  "bird",
+  "cat",
+  "deer",
+  "dog",
+  "frog",
+  "horse",
+  "ship",
+  "truck"
+ ]
+}

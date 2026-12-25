@@ -1,0 +1,10 @@
+# Install with:   pip install -r requirements.txt
+# Tested with Python 3.11-3.12
+
+libsvm-official>=3.32   # LIBSVM (Chang & Lin) - the SVM solver (svm_train / svm_predict)
+numpy>=1.24             # arrays, PCA, k-NN / Nearest Centroid distances
+scipy>=1.10             # reading SVHN .mat files
+pandas>=2.0             # result tables / CSV files
+matplotlib>=3.7         # all figures
+scikit-learn>=1.3       # LIBSVM-format reader, stratified splits, metrics, t-SNE, LinearSVC selector
+joblib>=1.2             # --jobs: training several SVM settings in parallel
